@@ -21,6 +21,14 @@ function SourceCard({ title, description, icon: Icon, accent, to, disabled = fal
     )
   }
 
+  if (to?.startsWith('http')) {
+    return (
+      <a href={to} className="source-card" style={style}>
+        {content}
+      </a>
+    )
+  }
+
   if (title === 'Settings') {
     style.width = '50%'
   }
