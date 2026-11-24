@@ -1,4 +1,5 @@
 # BeamHub
+Project is currently on-hold due to other priorities
 
 ![BeamHub Logo](frontend/public/favicon.png)
 ![BeamHub Screenshot](docs/images/Screenshot-main-menu.png)
