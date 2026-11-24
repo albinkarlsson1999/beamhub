@@ -89,7 +89,12 @@ function startPlayer(source, options = []) {
     args.push(source);
 
     const current = spawn('mpv', args, {
-        stdio: 'inherit'
+        stdio: 'inherit',
+        env: {
+            ...process.env,
+            DISPLAY: process.env.DISPLAY || ':0',
+            XAUTHORITY: process.env.XAUTHORITY || `/home/${process.env.USER || 'pi'}/.Xauthority`
+        }
     });
 
     player = current;
